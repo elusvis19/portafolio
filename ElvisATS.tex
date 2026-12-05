@@ -1,0 +1,113 @@
+% =====================================================================
+% CV TÉCNICO - VERSIÓN ATS - Elvis Moisés Crespo Rea
+% Compilar en Overleaf con pdfLaTeX
+% Una columna, sin tablas, sin iconos, texto extraíble (glyphtounicode).
+% =====================================================================
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+\titleformat{\section}{\normalsize\bfseries}{}{0pt}{\MakeUppercase}[\vspace{1pt}{\color{black!40}\titlerule[0.4pt]}]
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=1pt, topsep=2pt, parsep=0pt}
+
+% \entrada{Título}{Fechas}{Organización}{Lugar}
+\newcommand{\entrada}[4]{%
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}\par\vspace{2pt}}
+
+\begin{document}
+
+% ---------------- ENCABEZADO ----------------
+\begin{center}
+  {\LARGE\bfseries ELVIS MOISÉS CRESPO REA}\\[4pt]
+  Estudiante de Informática | Desarrollador Web Junior | Ecuador\\[2pt]
+  \href{mailto:elviscresporea1609@gmail.com}{elviscresporea1609@gmail.com} |
+  \href{https://www.linkedin.com/in/elvis-crespo-3124b3454/}{linkedin.com/in/elvis-crespo-3124b3454} |
+  \href{https://github.com/elusvis19}{github.com/elusvis19}
+\end{center}
+
+% ---------------- PERFIL ----------------
+\section{Perfil Profesional}
+Estudiante de bachillerato en Informática con experiencia en el desarrollo de páginas web y aplicaciones con HTML, CSS y JavaScript orientadas a resolver problemas cotidianos. Realicé pasantías en la Universidad Estatal Península de Santa Elena (UPSE) y desarrollo una plataforma digital educativa como proyecto de grado. Busco una oportunidad para aplicar mis conocimientos, fortalecer mis habilidades técnicas y crecer en el área del desarrollo de software.
+
+% ---------------- HABILIDADES ----------------
+\section{Habilidades Técnicas}
+\begin{itemize}
+  \item \textbf{Lenguajes y tecnologías web:} HTML5, CSS3, JavaScript
+  \item \textbf{Diseño:} Diseño web responsive, maquetación, experiencia de usuario (UX) básica
+  \item \textbf{Herramientas:} Git, GitHub, Visual Studio Code
+  \item \textbf{Habilidades blandas:} Trabajo en equipo, resolución de problemas, creatividad, responsabilidad, aprendizaje autónomo
+  \item \textbf{Idiomas:} Español (nativo), Inglés (avanzado)
+\end{itemize}
+
+% ---------------- EXPERIENCIA ----------------
+\section{Experiencia Profesional}
+\entrada{Pasante}{3 de agosto de 2026 -- 3 de septiembre de 2026}{Universidad Estatal Península de Santa Elena (UPSE)}{Santa Elena, Ecuador}
+\begin{itemize}
+  \item Apoyé en actividades del área tecnológica y de soporte informático de la institución.
+  \item Apliqué conocimientos de informática en tareas prácticas bajo la guía de personal especializado.
+  \item Desarrollé habilidades de trabajo en equipo, comunicación y responsabilidad en un entorno profesional.
+\end{itemize}
+
+% ---------------- PROYECTOS ----------------
+\section{Proyectos}
+\textbf{Plataforma Digital Educativa (Proyecto de Grado)} -- \href{https://github.com/elusvis19}{github.com/elusvis19}\\
+\textit{Tecnologías: HTML, CSS, JavaScript}
+\begin{itemize}
+  \item Diseño y desarrollo de una plataforma digital escolar como alternativa mejorada a la plataforma Idukay usada en el colegio.
+  \item Enfoque en una interfaz más clara e intuitiva para estudiantes, docentes y padres de familia.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{App Web de Objetos Perdidos} -- \href{https://github.com/elusvis19}{github.com/elusvis19}\\
+\textit{Tecnologías: HTML, CSS, JavaScript}
+\begin{itemize}
+  \item Aplicación para publicar y buscar objetos perdidos y encontrados, facilitando que las personas recuperen sus pertenencias.
+  \item Interfaz responsive con búsqueda y clasificación por categorías.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Mapa de Puntos de Reciclaje} -- \href{https://github.com/elusvis19}{github.com/elusvis19}\\
+\textit{Tecnologías: HTML, CSS, JavaScript}
+\begin{itemize}
+  \item Página web para consultar ubicaciones de reciclaje y fomentar el cuidado del medio ambiente.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Recordatorio de Medicinas} -- \href{https://github.com/elusvis19}{github.com/elusvis19}\\
+\textit{Tecnologías: HTML, CSS, JavaScript}
+\begin{itemize}
+  \item Aplicación web para registrar horarios de medicación y recibir recordatorios, pensada para adultos mayores.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Proyecto Interdisciplinar: Dasai Mochi (Robot)}\\
+\textit{Tecnologías: Electrónica, programación, trabajo en equipo}
+\begin{itemize}
+  \item Elaboración de un robot de escritorio Dasai Mochi, integrando conocimientos de distintas asignaturas.
+  \item Armado, programación y pruebas del robot, con presentación del proyecto en equipo.
+\end{itemize}
+
+% ---------------- EDUCACIÓN ----------------
+\section{Educación}
+\entrada{Bachillerato en Informática}{2013 -- Presente}{Unidad Educativa Liceo Cristiano Peninsular}{Ecuador}
+
+\end{document}
