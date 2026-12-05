@@ -1,0 +1,155 @@
+% =====================================================================
+% CV TÉCNICO - VERSIÓN DISEÑO (sin ATS) - Elvis Moisés Crespo Rea
+% Compilar en Overleaf con pdfLaTeX. Compilar DOS veces
+% (la barra lateral usa TikZ y necesita dos pasadas).
+% =====================================================================
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{calc}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{sidebar}{HTML}{2B3A55}
+\definecolor{accent}{HTML}{2A9D8F}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.1em, itemsep=1pt, topsep=2pt, parsep=0pt}
+
+% ---------- Macros ----------
+\newcommand{\rsec}[1]{%
+  \vspace{8pt}{\Large\bfseries\color{sidebar}#1}\\[-3pt]
+  {\color{accent}\rule{\linewidth}{1.2pt}}\vspace{4pt}}
+
+\newcommand{\lsec}[1]{%
+  \vspace{11pt}{\large\bfseries\color{white}\MakeUppercase{#1}}\\[-3pt]
+  {\color{accent}\rule{\linewidth}{1pt}}\vspace{5pt}}
+
+% \skillbar{Nombre}{porcentaje}
+\newcommand{\skillbar}[2]{%
+  {\color{white}\small #1}\\[1pt]
+  \tikz{\fill[white!25] (0,0) rectangle (4,0.13);
+        \fill[accent] (0,0) rectangle (#2*0.04,0.13);}\\[5pt]}
+
+\newcommand{\entry}[4]{%
+  {\bfseries\color{sidebar}#1} \hfill {\small\color{accent}\bfseries #2}\\
+  {\itshape #3} \hfill {\small #4}\par\vspace{2pt}}
+
+% \proj{Nombre}{Tecnologías}
+\newcommand{\proj}[2]{%
+  {\bfseries\color{sidebar}#1}\\{\footnotesize\itshape\color{accent}#2}\par\vspace{1pt}}
+
+\begin{document}
+
+% ---------- Fondo de la barra lateral ----------
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sidebar] (current page.north west) rectangle
+    ([xshift=0.33\paperwidth]current page.south west);
+  \fill[accent] (current page.north west) rectangle
+    ([xshift=0.33\paperwidth,yshift=-0.6cm]current page.north west);
+\end{tikzpicture}
+
+\vspace*{1.3cm}
+\hspace*{0.8cm}%
+% =============== COLUMNA IZQUIERDA ===============
+\begin{minipage}[t]{0.33\paperwidth-1.6cm}
+\color{white}
+
+% Foto circular opcional: sube un archivo "foto.jpg" (cuadrado) a Overleaf.
+% Si el archivo no existe, el CV compila igual sin foto.
+\IfFileExists{foto.jpg}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \clip (0,0) circle (1.7cm);
+    \node at (0,0) {\includegraphics[width=3.4cm,height=3.4cm]{foto.jpg}};
+  \end{tikzpicture}
+  \end{center}
+  \vspace{4pt}}{}
+
+{\LARGE\bfseries ELVIS MOISÉS\\CRESPO REA}\\[6pt]
+{\normalsize\color{accent}\bfseries Estudiante de Informática\\Desarrollador Web Junior}
+
+\lsec{Contacto}
+\footnotesize
+\faEnvelope\ \href{mailto:elviscresporea1609@gmail.com}{elviscresporea1609@gmail.com}\\[5pt]
+\faLinkedin\ \href{https://www.linkedin.com/in/elvis-crespo-3124b3454/}{Elvis Crespo}\\[5pt]
+\faGithub\ \href{https://github.com/elusvis19}{github.com/elusvis19}\\[5pt]
+\faMapMarker*\ Ecuador
+
+\lsec{Habilidades}
+\skillbar{HTML5}{85}
+\skillbar{CSS3}{85}
+\skillbar{JavaScript}{60}
+\skillbar{Diseño responsive}{75}
+\skillbar{Git / GitHub}{60}
+
+\lsec{Habilidades blandas}
+\small
+Trabajo en equipo\\
+Resolución de problemas\\
+Creatividad\\
+Responsabilidad\\
+Aprendizaje autónomo
+
+\lsec{Idiomas}
+\small
+Español \hfill Nativo\\
+Inglés \hfill Avanzado
+\end{minipage}%
+\hspace{0.8cm}%
+\hspace{0.4cm}%
+% =============== COLUMNA DERECHA ===============
+\begin{minipage}[t]{0.67\paperwidth-1.2cm}
+\color{black}\small
+
+\vspace{0.2cm}
+\rsec{\faUser\ Perfil}
+Estudiante de bachillerato en Informática apasionado por crear páginas web y aplicaciones útiles para las personas. Realicé pasantías en la UPSE y desarrollo una plataforma digital educativa como proyecto de grado. Busco seguir aprendiendo y crecer en el desarrollo de software.
+
+\rsec{\faBriefcase\ Experiencia}
+\entry{Pasante}{3 ago 2026 -- 3 sep 2026}{Universidad Estatal Península de Santa Elena (UPSE)}{Santa Elena}
+\begin{itemize}
+  \item Apoyo en actividades del área tecnológica y soporte informático.
+  \item Aplicación de conocimientos de informática en tareas prácticas guiadas.
+  \item Desarrollo de trabajo en equipo, comunicación y responsabilidad.
+\end{itemize}
+
+\rsec{\faCode\ Proyectos}
+\proj{Plataforma Digital Educativa -- Proyecto de Grado}{HTML · CSS · JavaScript}
+Alternativa mejorada a Idukay, con interfaz más clara para estudiantes, docentes y padres.
+\vspace{4pt}
+
+\proj{App Web de Objetos Perdidos}{HTML · CSS · JavaScript}
+Permite publicar y buscar objetos perdidos y encontrados por categoría.
+\vspace{4pt}
+
+\proj{Mapa de Puntos de Reciclaje}{HTML · CSS · JavaScript}
+Consulta de ubicaciones de reciclaje para cuidar el medio ambiente.
+\vspace{4pt}
+
+\proj{Recordatorio de Medicinas}{HTML · CSS · JavaScript}
+Registro de horarios de medicación con recordatorios para adultos mayores.
+\vspace{4pt}
+
+\proj{Proyecto Interdisciplinar: Dasai Mochi (Robot)}{Electrónica · Programación · Trabajo en equipo}
+Elaboración de un robot de escritorio Dasai Mochi integrando varias asignaturas.
+
+\rsec{\faGraduationCap\ Educación}
+\entry{Bachillerato en Informática}{2013 -- Presente}{Unidad Educativa Liceo Cristiano Peninsular}{Ecuador}
+
+\vspace{4pt}
+{\footnotesize\color{accent}\faGithub\ Más proyectos en \href{https://github.com/elusvis19}{github.com/elusvis19}}
+\end{minipage}
+
+\end{document}
